@@ -1,0 +1,140 @@
+body{
+
+margin:0;
+font-family: Tahoma, sans-serif;
+
+}
+
+.layout{
+
+display:grid;
+
+grid-template-columns:180px 1fr;
+
+grid-template-rows:80px 1fr 60px;
+
+grid-template-areas:
+
+"cabecalho cabecalho"
+"lateral principal"
+"rodape rodape";
+
+height:100vh;
+
+}
+
+.cabecalho{
+
+grid-area:cabecalho;
+
+background:#4a148c;
+color:white;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+animation: surgir 2s;
+
+}
+
+.lateral{
+
+grid-area:lateral;
+
+background:#ede7f6;
+
+padding:15px;
+
+}
+
+.lateral ul{
+
+list-style:none;
+padding:0;
+
+}
+
+.lateral li{
+
+padding:10px;
+margin-bottom:8px;
+
+cursor:pointer;
+
+}
+
+.lateral li:hover{
+
+background:#d1c4e9;
+
+}
+
+.principal{
+
+grid-area:principal;
+
+padding:20px;
+
+}
+
+
+h2::before{
+
+content:"📚 ";
+font-size:20px;
+
+}
+
+.blocos{
+
+display:flex;
+gap:15px;
+
+margin-top:20px;
+
+}
+
+
+.bloco{
+
+width:120px;
+height:80px;
+
+background:#7e57c2;
+color:white;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+animation: girar 4s infinite linear;
+
+}
+
+.rodape{
+
+grid-area:rodape;
+
+background:#4a148c;
+color:white;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+}
+
+@keyframes surgir{
+
+from{opacity:0;}
+to{opacity:1;}
+
+}
+
+@keyframes girar{
+
+0%{transform:rotate(0);}
+100%{transform:rotate(360deg);}
+
+}
